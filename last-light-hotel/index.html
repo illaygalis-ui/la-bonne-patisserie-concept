@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#14244c">
+  <title>Last Light Hotel</title>
+  <meta name="description" content="A cozy management game about a small hotel at the edge of the world, where every guest is the last of something.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="scene" aria-label="The Last Light Hotel, seen from the side like a dollhouse"></canvas>
+  <div id="ui"></div>
+  <div class="rotate-hint"><div><strong>Turn your phone sideways</strong><span>The hotel is wider than it is tall.</span></div></div>
+  <noscript><div class="file-warning"><div>Last Light Hotel needs JavaScript.</div></div></noscript>
+  <script>
+    // ES modules don't load from file:// in most browsers. Explain instead of showing a blank page.
+    if (location.protocol === 'file:') {
+      document.addEventListener('DOMContentLoaded', function () {
+        var d = document.createElement('div');
+        d.className = 'file-warning';
+        d.innerHTML = '<div><h2>Almost there</h2><p>Browsers block game scripts opened straight from a file. Start a tiny local server in this folder:</p><code>python3 -m http.server 8000</code><p>then open <b>http://localhost:8000</b>.</p></div>';
+        document.body.appendChild(d);
+      });
+    }
+  </script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
